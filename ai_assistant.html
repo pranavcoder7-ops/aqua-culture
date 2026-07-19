@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>AquaSmart AI Assistant</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+
+<style>
+
+body{
+
+    background:linear-gradient(135deg,#e0f7ff,#eef5ff);
+
+}
+
+
+.navbar{
+
+    background:#0d6efd;
+
+}
+
+
+.chat-box{
+
+    max-width:900px;
+
+    margin:40px auto;
+
+    background:white;
+
+    border-radius:25px;
+
+    box-shadow:0 10px 30px rgba(0,0,0,0.15);
+
+    padding:30px;
+
+}
+
+
+
+.ai-header{
+
+    text-align:center;
+
+}
+
+
+.ai-icon{
+
+    font-size:60px;
+
+}
+
+
+
+.message{
+
+    background:#e8f5e9;
+
+    border-radius:20px;
+
+    padding:20px;
+
+    margin-top:25px;
+
+    white-space:pre-line;
+
+}
+
+
+
+textarea{
+
+    border-radius:20px !important;
+
+}
+
+
+button{
+
+    border-radius:20px !important;
+
+}
+
+
+.card{
+
+    border:none;
+
+    border-radius:18px;
+
+    transition:.3s;
+
+}
+
+
+.card:hover{
+
+    transform:translateY(-5px);
+
+}
+
+
+</style>
+
+
+</head>
+
+
+<body>
+
+
+<nav class="navbar navbar-dark">
+
+<div class="container">
+
+<a class="navbar-brand fw-bold">
+
+🐟 AquaSmart AI
+
+</a>
+
+
+<a href="/dashboard" class="btn btn-light">
+
+Dashboard
+
+</a>
+
+
+</div>
+
+</nav>
+
+
+
+<div class="container">
+
+
+<div class="chat-box">
+
+
+<div class="ai-header">
+
+
+<div class="ai-icon">
+
+🤖🐟
+
+</div>
+
+
+<h2>
+AquaSmart AI Assistant
+</h2>
+
+
+<p class="text-muted">
+
+Your intelligent fish farming assistant
+
+</p>
+
+
+</div>
+
+
+
+<hr>
+
+
+
+<form method="POST" action="/ai-assistant">
+
+
+<label class="fw-bold">
+
+Ask your question
+
+</label>
+
+
+<textarea
+
+name="question"
+
+class="form-control mt-2"
+
+rows="3"
+
+placeholder="Example: My fish are not eating, what should I do?"
+
+required></textarea>
+
+
+
+<button
+
+class="btn btn-primary w-100 mt-3">
+
+🤖 Ask AquaSmart AI
+
+</button>
+
+
+</form>
+
+
+
+
+{% if answer %}
+
+
+<div class="message">
+
+
+<h5>
+
+🤖 AI Response
+
+</h5>
+
+
+{{ answer }}
+
+
+</div>
+
+
+{% endif %}
+
+
+
+<hr>
+
+
+<h5>
+
+💡 Quick Questions
+
+</h5>
+
+
+<div class="row mt-3">
+
+
+<div class="col-md-3">
+
+<div class="card p-3 text-center">
+
+💧
+
+<br>
+
+Water Quality
+
+</div>
+
+</div>
+
+
+
+<div class="col-md-3">
+
+<div class="card p-3 text-center">
+
+🌡
+
+<br>
+
+Temperature
+
+</div>
+
+</div>
+
+
+
+<div class="col-md-3">
+
+<div class="card p-3 text-center">
+
+🐟
+
+<br>
+
+Fish Disease
+
+</div>
+
+</div>
+
+
+
+<div class="col-md-3">
+
+<div class="card p-3 text-center">
+
+🍚
+
+<br>
+
+Feeding
+
+</div>
+
+</div>
+
+
+
+</div>
+
+
+
+</div>
+
+
+</div>
+
+
+
+</body>
+
+</html>
